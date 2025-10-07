@@ -1,0 +1,1293 @@
+{
+   "africa": {
+      "morocco": {
+         "identifier": 1,
+         "relCoords": [
+            0.276,
+            0.118
+         ]
+      },
+      "algeria": {
+         "identifier": 2,
+         "relCoords": [
+            0.356,
+            0.109
+         ]
+      },
+      "tunisia": {
+         "identifier": 3,
+         "relCoords": [
+            0.414,
+            0.078
+         ]
+      },
+      "libya": {
+         "identifier": 4,
+         "relCoords": [
+            0.483,
+            0.166
+         ]
+      },
+      "egypt": {
+         "identifier": 5,
+         "relCoords": [
+            0.6,
+            0.169
+         ]
+      },
+      "sudan": {
+         "identifier": 6,
+         "relCoords": [
+            0.598,
+            0.319
+         ]
+      },
+      "chad": {
+         "identifier": 7,
+         "relCoords": [
+            0.495,
+            0.319
+         ]
+      },
+      "niger": {
+         "identifier": 8,
+         "relCoords": [
+            0.407,
+            0.311
+         ]
+      },
+      "mali": {
+         "identifier": 9,
+         "relCoords": [
+            0.31,
+            0.285
+         ]
+      },
+      "mauritania": {
+         "identifier": 10,
+         "relCoords": [
+            0.246,
+            0.272
+         ]
+      },
+      "senegal": {
+         "identifier": 11,
+         "relCoords": [
+            0.199,
+            0.338
+         ]
+      },
+      "gambia": {
+         "identifier": 12,
+         "relCoords": [
+            0.194,
+            0.359
+         ]
+      },
+      "guinea-bissau": {
+         "identifier": 13,
+         "relCoords": [
+            0.204,
+            0.375
+         ]
+      },
+      "guinea": {
+         "identifier": 14,
+         "relCoords": [
+            0.243,
+            0.394
+         ]
+      },
+      "sierra leone": {
+         "identifier": 15,
+         "relCoords": [
+            0.229,
+            0.419
+         ]
+      },
+      "liberia": {
+         "identifier": 16,
+         "relCoords": [
+            0.247,
+            0.443
+         ]
+      },
+      "ivory coast": {
+         "identifier": 17,
+         "relCoords": [
+            0.283,
+            0.433
+         ]
+      },
+      "burkina faso": {
+         "identifier": 18,
+         "relCoords": [
+            0.319,
+            0.368
+         ]
+      },
+      "ghana": {
+         "identifier": 19,
+         "relCoords": [
+            0.322,
+            0.425
+         ]
+      },
+      "togo": {
+         "identifier": 20,
+         "relCoords": [
+            0.342,
+            0.42
+         ]
+      },
+      "benin": {
+         "identifier": 21,
+         "relCoords": [
+            0.353,
+            0.395
+         ]
+      },
+      "nigeria": {
+         "identifier": 22,
+         "relCoords": [
+            0.401,
+            0.419
+         ]
+      },
+      "cameroon": {
+         "identifier": 23,
+         "relCoords": [
+            0.445,
+            0.461
+         ]
+      },
+      "central african republic": {
+         "identifier": 24,
+         "relCoords": [
+            0.512,
+            0.435
+         ]
+      },
+      "south sudan": {
+         "identifier": 25,
+         "relCoords": [
+            0.596,
+            0.44
+         ]
+      },
+      "ethiopia": {
+         "identifier": 26,
+         "relCoords": [
+            0.668,
+            0.41
+         ]
+      },
+      "eritrea": {
+         "identifier": 27,
+         "relCoords": [
+            0.665,
+            0.331
+         ]
+      },
+      "djibouti": {
+         "identifier": 28,
+         "relCoords": [
+            0.706,
+            0.378
+         ]
+      },
+      "somalia": {
+         "identifier": 29,
+         "relCoords": [
+            0.762,
+            0.421
+         ]
+      },
+      "kenya": {
+         "identifier": 30,
+         "relCoords": [
+            0.666,
+            0.512
+         ]
+      },
+      "uganda": {
+         "identifier": 31,
+         "relCoords": [
+            0.617,
+            0.506
+         ]
+      },
+      "democratic republic of the congo": {
+         "identifier": 32,
+         "relCoords": [
+            0.544,
+            0.53
+         ]
+      },
+      "republic of the congo": {
+         "identifier": 33,
+         "relCoords": [
+            0.468,
+            0.522
+         ]
+      },
+      "gabon": {
+         "identifier": 34,
+         "relCoords": [
+            0.439,
+            0.518
+         ]
+      },
+      "equatorial guinea": {
+         "identifier": 35,
+         "relCoords": [
+            0.424,
+            0.5
+         ]
+      },
+      "sao tome and principe": {
+         "identifier": 36,
+         "relCoords": [
+            0.371,
+            0.515
+         ]
+      },
+      "angola": {
+         "identifier": 37,
+         "relCoords": [
+            0.485,
+            0.659
+         ]
+      },
+      "zambia": {
+         "identifier": 38,
+         "relCoords": [
+            0.565,
+            0.691
+         ]
+      },
+      "burundi": {
+         "identifier": 39,
+         "relCoords": [
+            0.593,
+            0.561
+         ]
+      },
+      "rwanda": {
+         "identifier": 40,
+         "relCoords": [
+            0.595,
+            0.537
+         ]
+      },
+      "tanzania": {
+         "identifier": 41,
+         "relCoords": [
+            0.639,
+            0.583
+         ]
+      },
+      "mozambique": {
+         "identifier": 42,
+         "relCoords": [
+            0.666,
+            0.684
+         ]
+      },
+      "malawi": {
+         "identifier": 43,
+         "relCoords": [
+            0.628,
+            0.669
+         ]
+      },
+      "zimbabwe": {
+         "identifier": 44,
+         "relCoords": [
+            0.595,
+            0.744
+         ]
+      },
+      "botswana": {
+         "identifier": 45,
+         "relCoords": [
+            0.542,
+            0.779
+         ]
+      },
+      "namibia": {
+         "identifier": 46,
+         "relCoords": [
+            0.481,
+            0.784
+         ]
+      },
+      "south africa": {
+         "identifier": 47,
+         "relCoords": [
+            0.542,
+            0.886
+         ]
+      },
+      "lesotho": {
+         "identifier": 48,
+         "relCoords": [
+            0.58,
+            0.877
+         ]
+      },
+      "swaziland": {
+         "identifier": 49,
+         "relCoords": [
+            0.607,
+            0.839
+         ]
+      },
+      "madagascar": {
+         "identifier": 50,
+         "relCoords": [
+            0.741,
+            0.752
+         ]
+      },
+      "seychelles": {
+         "identifier": 51,
+         "relCoords": [
+            0.754,
+            0.584
+         ]
+      },
+      "comoros": {
+         "identifier": 52,
+         "relCoords": [
+            0.714,
+            0.656
+         ]
+      },
+      "mayotte": {
+         "identifier": 53,
+         "relCoords": [
+            0.728,
+            0.669
+         ]
+      },
+      "cape verde": {
+         "identifier": 54,
+         "relCoords": [
+            0.128,
+            0.338
+         ]
+      },
+      "mauritius": {
+         "identifier": 55,
+         "relCoords": [
+            0.837,
+            0.757
+         ]
+      }
+   },
+   "europe": {
+      "iceland": {
+         "identifier": 1,
+         "relCoords": [
+            0.131,
+            0.299
+         ]
+      },
+      "faroe islands": {
+         "identifier": 2,
+         "relCoords": [
+            0.28,
+            0.365
+         ]
+      },
+      "ireland": {
+         "identifier": 3,
+         "relCoords": [
+            0.274,
+            0.611
+         ]
+      },
+      "united kingdom": {
+         "identifier": 4,
+         "relCoords": [
+            0.345,
+            0.632
+         ]
+      },
+      "norway": {
+         "identifier": 5,
+         "relCoords": [
+            0.438,
+            0.455
+         ]
+      },
+      "denmark": {
+         "identifier": 6,
+         "relCoords": [
+            0.452,
+            0.532
+         ]
+      },
+      "sweden": {
+         "identifier": 7,
+         "relCoords": [
+            0.509,
+            0.502
+         ]
+      },
+      "finland": {
+         "identifier": 8,
+         "relCoords": [
+            0.606,
+            0.406
+         ]
+      },
+      "russia": {
+         "identifier": 9,
+         "relCoords": [
+            0.743,
+            0.453
+         ]
+      },
+      "estonia": {
+         "identifier": 10,
+         "relCoords": [
+            0.62,
+            0.46
+         ]
+      },
+      "latvia": {
+         "identifier": 11,
+         "relCoords": [
+            0.618,
+            0.508
+         ]
+      },
+      "lithuania": {
+         "identifier": 12,
+         "relCoords": [
+            0.607,
+            0.556
+         ]
+      },
+      "belarus": {
+         "identifier": 13,
+         "relCoords": [
+            0.648,
+            0.581
+         ]
+      },
+      "poland": {
+         "identifier": 14,
+         "relCoords": [
+            0.562,
+            0.608
+         ]
+      },
+      "germany": {
+         "identifier": 15,
+         "relCoords": [
+            0.463,
+            0.624
+         ]
+      },
+      "netherlands": {
+         "identifier": 16,
+         "relCoords": [
+            0.41,
+            0.619
+         ]
+      },
+      "belgium": {
+         "identifier": 17,
+         "relCoords": [
+            0.401,
+            0.658
+         ]
+      },
+      "luxembourg": {
+         "identifier": 18,
+         "relCoords": [
+            0.416,
+            0.682
+         ]
+      },
+      "france": {
+         "identifier": 19,
+         "relCoords": [
+            0.381,
+            0.71
+         ]
+      },
+      "switzerland": {
+         "identifier": 20,
+         "relCoords": [
+            0.441,
+            0.742
+         ]
+      },
+      "liechtenstein": {
+         "identifier": 21,
+         "relCoords": [
+            0.454,
+            0.739
+         ]
+      },
+      "austria": {
+         "identifier": 22,
+         "relCoords": [
+            0.504,
+            0.72
+         ]
+      },
+      "czechia": {
+         "identifier": 23,
+         "relCoords": [
+            0.508,
+            0.677
+         ]
+      },
+      "slovakia": {
+         "identifier": 24,
+         "relCoords": [
+            0.553,
+            0.704
+         ]
+      },
+      "ukraine": {
+         "identifier": 25,
+         "relCoords": [
+            0.691,
+            0.676
+         ]
+      },
+      "moldova": {
+         "identifier": 26,
+         "relCoords": [
+            0.656,
+            0.733
+         ]
+      },
+      "romania": {
+         "identifier": 27,
+         "relCoords": [
+            0.617,
+            0.757
+         ]
+      },
+      "bulgaria": {
+         "identifier": 28,
+         "relCoords": [
+            0.62,
+            0.828
+         ]
+      },
+      "greece": {
+         "identifier": 29,
+         "relCoords": [
+            0.586,
+            0.887
+         ]
+      },
+      "albania": {
+         "identifier": 30,
+         "relCoords": [
+            0.566,
+            0.858
+         ]
+      },
+      "north macedonia": {
+         "identifier": 31,
+         "relCoords": [
+            0.583,
+            0.846
+         ]
+      },
+      "montenegro": {
+         "identifier": 32,
+         "relCoords": [
+            0.556,
+            0.825
+         ]
+      },
+      "serbia": {
+         "identifier": 33,
+         "relCoords": [
+            0.572,
+            0.797
+         ]
+      },
+      "bosnia and herzegovina": {
+         "identifier": 34,
+         "relCoords": [
+            0.542,
+            0.797
+         ]
+      },
+      "croatia": {
+         "identifier": 35,
+         "relCoords": [
+            0.527,
+            0.769
+         ]
+      },
+      "hungary": {
+         "identifier": 36,
+         "relCoords": [
+            0.555,
+            0.739
+         ]
+      },
+      "slovenia": {
+         "identifier": 37,
+         "relCoords": [
+            0.509,
+            0.762
+         ]
+      },
+      "san marino": {
+         "identifier": 38,
+         "relCoords": [
+            0.485,
+            0.803
+         ]
+      },
+      "italy": {
+         "identifier": 39,
+         "relCoords": [
+            0.483,
+            0.828
+         ]
+      },
+      "andorra": {
+         "identifier": 40,
+         "relCoords": [
+            0.368,
+            0.829
+         ]
+      },
+      "spain": {
+         "identifier": 41,
+         "relCoords": [
+            0.314,
+            0.863
+         ]
+      },
+      "portugal": {
+         "identifier": 42,
+         "relCoords": [
+            0.264,
+            0.86
+         ]
+      }
+   },
+   "south america": {
+      "suriname": {
+         "identifier": 1,
+         "relCoords": [
+            0.518,
+            0.156
+         ]
+      },
+      "guyana": {
+         "identifier": 2,
+         "relCoords": [
+            0.49,
+            0.139
+         ]
+      },
+      "trinidad and tobago": {
+         "identifier": 3,
+         "relCoords": [
+            0.474,
+            0.081
+         ]
+      },
+      "venezuela": {
+         "identifier": 4,
+         "relCoords": [
+            0.439,
+            0.113
+         ]
+      },
+      "aruba": {
+         "identifier": 5,
+         "relCoords": [
+            0.403,
+            0.065
+         ]
+      },
+      "colombia": {
+         "identifier": 6,
+         "relCoords": [
+            0.366,
+            0.147
+         ]
+      },
+      "ecuador": {
+         "identifier": 7,
+         "relCoords": [
+            0.333,
+            0.214
+         ]
+      },
+      "peru": {
+         "identifier": 8,
+         "relCoords": [
+            0.352,
+            0.325
+         ]
+      },
+      "chile": {
+         "identifier": 9,
+         "relCoords": [
+            0.393,
+            0.582
+         ]
+      },
+      "argentina": {
+         "identifier": 10,
+         "relCoords": [
+            0.441,
+            0.577
+         ]
+      },
+      "falkland islands": {
+         "identifier": 11,
+         "relCoords": [
+            0.493,
+            0.855
+         ]
+      },
+      "uruguay": {
+         "identifier": 12,
+         "relCoords": [
+            0.514,
+            0.576
+         ]
+      },
+      "paraguay": {
+         "identifier": 13,
+         "relCoords": [
+            0.494,
+            0.458
+         ]
+      },
+      "bolivia": {
+         "identifier": 14,
+         "relCoords": [
+            0.445,
+            0.386
+         ]
+      }
+   },
+   "asia": {
+      "turkey": {
+         "identifier": 1,
+         "relCoords": [
+            0.103,
+            0.336
+         ]
+      },
+      "georgia": {
+         "identifier": 2,
+         "relCoords": [
+            0.172,
+            0.299
+         ]
+      },
+      "azerbaijan": {
+         "identifier": 3,
+         "relCoords": [
+            0.208,
+            0.327
+         ]
+      },
+      "armenia": {
+         "identifier": 4,
+         "relCoords": [
+            0.182,
+            0.325
+         ]
+      },
+      "kazakhstan": {
+         "identifier": 5,
+         "relCoords": [
+            0.354,
+            0.202
+         ]
+      },
+      "mongolia": {
+         "identifier": 6,
+         "relCoords": [
+            0.628,
+            0.224
+         ]
+      },
+      "china": {
+         "identifier": 7,
+         "relCoords": [
+            0.726,
+            0.371
+         ]
+      },
+      "north korea": {
+         "identifier": 8,
+         "relCoords": [
+            0.812,
+            0.335
+         ]
+      },
+      "south korea": {
+         "identifier": 9,
+         "relCoords": [
+            0.822,
+            0.378
+         ]
+      },
+      "japan": {
+         "identifier": 10,
+         "relCoords": [
+            0.909,
+            0.381
+         ]
+      },
+      "taiwan": {
+         "identifier": 11,
+         "relCoords": [
+            0.77,
+            0.528
+         ]
+      },
+      "philippines": {
+         "identifier": 12,
+         "relCoords": [
+            0.769,
+            0.614
+         ]
+      },
+      "indonesia": {
+         "identifier": 13,
+         "relCoords": [
+            0.67,
+            0.849
+         ]
+      },
+      "brunei": {
+         "identifier": 14,
+         "relCoords": [
+            0.72,
+            0.725
+         ]
+      },
+      "singapore": {
+         "identifier": 15,
+         "relCoords": [
+            0.642,
+            0.765
+         ]
+      },
+      "malaysia": {
+         "identifier": 16,
+         "relCoords": [
+            0.626,
+            0.738
+         ]
+      },
+      "vietnam": {
+         "identifier": 17,
+         "relCoords": [
+            0.672,
+            0.65
+         ]
+      },
+      "cambodia": {
+         "identifier": 18,
+         "relCoords": [
+            0.645,
+            0.648
+         ]
+      },
+      "laos": {
+         "identifier": 19,
+         "relCoords": [
+            0.629,
+            0.571
+         ]
+      },
+      "thailand": {
+         "identifier": 20,
+         "relCoords": [
+            0.609,
+            0.628
+         ]
+      },
+      "myanmar": {
+         "identifier": 21,
+         "relCoords": [
+            0.578,
+            0.56
+         ]
+      },
+      "bangladesh": {
+         "identifier": 22,
+         "relCoords": [
+            0.529,
+            0.524
+         ]
+      },
+      "bhutan": {
+         "identifier": 23,
+         "relCoords": [
+            0.534,
+            0.485
+         ]
+      },
+      "nepal": {
+         "identifier": 24,
+         "relCoords": [
+            0.489,
+            0.481
+         ]
+      },
+      "sri lanka": {
+         "identifier": 25,
+         "relCoords": [
+            0.46,
+            0.701
+         ]
+      },
+      "maldives": {
+         "identifier": 26,
+         "relCoords": [
+            0.4,
+            0.736
+         ]
+      },
+      "india": {
+         "identifier": 27,
+         "relCoords": [
+            0.428,
+            0.483
+         ]
+      },
+      "pakistan": {
+         "identifier": 28,
+         "relCoords": [
+            0.382,
+            0.445
+         ]
+      },
+      "tajikistan": {
+         "identifier": 29,
+         "relCoords": [
+            0.395,
+            0.354
+         ]
+      },
+      "kyrgyzstan": {
+         "identifier": 30,
+         "relCoords": [
+            0.409,
+            0.31
+         ]
+      },
+      "uzbekistan": {
+         "identifier": 31,
+         "relCoords": [
+            0.333,
+            0.313
+         ]
+      },
+      "turkmenistan": {
+         "identifier": 32,
+         "relCoords": [
+            0.301,
+            0.339
+         ]
+      },
+      "afghanistan": {
+         "identifier": 33,
+         "relCoords": [
+            0.341,
+            0.408
+         ]
+      },
+      "iran": {
+         "identifier": 34,
+         "relCoords": [
+            0.261,
+            0.419
+         ]
+      },
+      "iraq": {
+         "identifier": 35,
+         "relCoords": [
+            0.17,
+            0.415
+         ]
+      },
+      "syria": {
+         "identifier": 36,
+         "relCoords": [
+            0.133,
+            0.394
+         ]
+      },
+      "lebanon": {
+         "identifier": 37,
+         "relCoords": [
+            0.115,
+            0.408
+         ]
+      },
+      "cyprus": {
+         "identifier": 38,
+         "relCoords": [
+            0.095,
+            0.396
+         ]
+      },
+      "palestine": {
+         "identifier": 39,
+         "relCoords": [
+            0.11,
+            0.433
+         ]
+      },
+      "israel": {
+         "identifier": 40,
+         "relCoords": [
+            0.106,
+            0.448
+         ]
+      },
+      "jordan": {
+         "identifier": 41,
+         "relCoords": [
+            0.12,
+            0.446
+         ]
+      },
+      "kuwait": {
+         "identifier": 42,
+         "relCoords": [
+            0.207,
+            0.465
+         ]
+      },
+      "saudi arabia": {
+         "identifier": 43,
+         "relCoords": [
+            0.19,
+            0.532
+         ]
+      },
+      "bahrain": {
+         "identifier": 44,
+         "relCoords": [
+            0.228,
+            0.496
+         ]
+      },
+      "qatar": {
+         "identifier": 45,
+         "relCoords": [
+            0.237,
+            0.512
+         ]
+      },
+      "united arab emirates": {
+         "identifier": 46,
+         "relCoords": [
+            0.258,
+            0.525
+         ]
+      },
+      "oman": {
+         "identifier": 47,
+         "relCoords": [
+            0.274,
+            0.558
+         ]
+      },
+      "yemen": {
+         "identifier": 48,
+         "relCoords": [
+            0.209,
+            0.619
+         ]
+      }
+   },
+   "oceania": {
+      "australia": {
+         "identifier": 1,
+         "relCoords": [
+            0.296,
+            0.606
+         ]
+      },
+      "papua new guinea": {
+         "identifier": 2,
+         "relCoords": [
+            0.264,
+            0.336
+         ]
+      },
+      "palau": {
+         "identifier": 3,
+         "relCoords": [
+            0.212,
+            0.191
+         ]
+      },
+      "guam": {
+         "identifier": 4,
+         "relCoords": [
+            0.28,
+            0.147
+         ]
+      },
+      "northern mariana islands": {
+         "identifier": 5,
+         "relCoords": [
+            0.292,
+            0.087
+         ]
+      },
+      "micronesia": {
+         "identifier": 6,
+         "relCoords": [
+            0.354,
+            0.196
+         ]
+      },
+      "marshall islands": {
+         "identifier": 7,
+         "relCoords": [
+            0.467,
+            0.142
+         ]
+      },
+      "kiribati": {
+         "identifier": 8,
+         "relCoords": [
+            0.507,
+            0.267
+         ]
+      },
+      "nauru": {
+         "identifier": 9,
+         "relCoords": [
+            0.443,
+            0.287
+         ]
+      },
+      "solomon islands": {
+         "identifier": 10,
+         "relCoords": [
+            0.373,
+            0.351
+         ]
+      },
+      "vanuatu": {
+         "identifier": 11,
+         "relCoords": [
+            0.442,
+            0.437
+         ]
+      },
+      "new caledonia": {
+         "identifier": 12,
+         "relCoords": [
+            0.43,
+            0.493
+         ]
+      },
+      "norfolk island": {
+         "identifier": 13,
+         "relCoords": [
+            0.451,
+            0.578
+         ]
+      },
+      "new zealand": {
+         "identifier": 14,
+         "relCoords": [
+            0.486,
+            0.741
+         ]
+      },
+      "fiji": {
+         "identifier": 15,
+         "relCoords": [
+            0.528,
+            0.456
+         ]
+      },
+      "tuvalu": {
+         "identifier": 16,
+         "relCoords": [
+            0.534,
+            0.365
+         ]
+      },
+      "wallis and futuna": {
+         "identifier": 17,
+         "relCoords": [
+            0.571,
+            0.414
+         ]
+      },
+      "tonga": {
+         "identifier": 18,
+         "relCoords": [
+            0.585,
+            0.478
+         ]
+      },
+      "samoa": {
+         "identifier": 19,
+         "relCoords": [
+            0.605,
+            0.415
+         ]
+      },
+      "american samoa": {
+         "identifier": 20,
+         "relCoords": [
+            0.629,
+            0.42
+         ]
+      },
+      "niue": {
+         "identifier": 21,
+         "relCoords": [
+            0.624,
+            0.469
+         ]
+      },
+      "cook islands": {
+         "identifier": 22,
+         "relCoords": [
+            0.701,
+            0.48
+         ]
+      },
+      "french polynesia": {
+         "identifier": 23,
+         "relCoords": [
+            0.838,
+            0.466
+         ]
+      },
+      "tokelau": {
+         "identifier": 24,
+         "relCoords": [
+            0.595,
+            0.36
+         ]
+      }
+   }
+}
